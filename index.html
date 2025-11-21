@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Casal</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        background-color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+    }
+
+    .container {
+        display: flex;
+        gap: 40px;
+    }
+
+    h1 {
+        color: white;
+    }
+
+    .card {
+        background: #111;
+        width: 320px;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.4);
+        color: white;
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    .card h2 {
+        margin-top: 20px;    
+    }
+
+    img {
+        border-radius: 10px;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        margin-top: 20px;
+        font-size: 18px;
+    }
+
+    a {
+        font-size: 18px;
+        text-decoration: none;
+        animation: rgbCycle 3s infinite;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        opacity: 0.8;
+    }
+
+    @keyframes rgbCycle {
+        0% { color: rgb(174, 0, 255); }
+        33% { color: rgb(255, 0, 255); }
+        66% { color: rgb(255, 0, 212); }
+        100% {color: rgb(174, 0, 255); }
+    }
+
+    
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <h1>Brayan Medeiros de Souza</h1>
+        <img src="minhaft.jpg" alt="Minha foto" width="200">
+        <h2>Meus Objetivos</h2>
+        <ul>
+            <li>Aprender Programação</li>
+            <li>Conseguir platinar a programação</li>
+            <li>Arranjar um trabalho</li>
+            <li>Ter uma boa condição de vida</li>
+        </ul>
+        <h2>Site que eu uso</h2>
+        <a href="https://chat.openai.com" target="_blank">Clique aqui</a>
+    </div>
+
+    <div class="card">
+        <h1>Maria Clara Blanc</h1>
+        <img src="suafoto.jpg" alt="Sua Foto">
+        <h2>Objetivos de vida</h2>
+        <ul>
+            <li>Aprender empreendedorismo</li>
+            <li>Ter uma empresa própria</li>
+            <li>Ficar rica</li>
+            <li>Ter uma boa vida</li>
+        </ul>
+        <h2>Site que uso</h2>
+        <a href="https://gemini.google.com/?hl=pt-BR" target="_blank">Clique aqui</a>
+    </div>
+
+</div>
+</body>
+</html>
